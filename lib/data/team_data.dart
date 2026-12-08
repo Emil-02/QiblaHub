@@ -12,11 +12,11 @@ abstract final class TeamData {
   static const lecturer = 'Dr. ALAMSYAH, S.Pd. I., M.H';
 
   static const members = <TeamMember>[
-    TeamMember(name: 'Dwi Azzahra Sasqila Fitri', studentId: '105841118724'),
-    TeamMember(name: 'Wuri Satya Natama', studentId: '105841118824'),
-    TeamMember(name: 'Emil Rahmat', studentId: '105841119124'),
-    TeamMember(name: 'Tyara Ayuliansyah', studentId: '105841119524'),
-    TeamMember(name: 'Gefira Nur Fatima', studentId: '105841120124'),
-    TeamMember(name: 'Muh Rafly Aprial Ridho', studentId: '105841120324'),
+    TeamMember(name: 'Dwi Azzahra Sasqila Fitri'),
+    TeamMember(name: 'Wuri Satya Natama'),
+    TeamMember(name: 'Emil Rahmat'),
+    TeamMember(name: 'Tyara Ayuliansyah'),
+    TeamMember(name: 'Gefira Nur Fatima'),
+    TeamMember(name: 'Muh Rafly Aprial Ridho'),
   ];
 }

@@ -132,12 +132,6 @@ class DevelopmentTeamSheet extends StatelessWidget {
                         height: 1.35,
                       ),
                     ),
-                    subtitle: Text(
-                      member.studentId,
-                      style: const TextStyle(
-                        fontFeatures: [FontFeature.tabularFigures()],
-                      ),
-                    ),
                   ),
                   if (index < TeamData.members.length - 1)
                     const Divider(height: 1, indent: 72),

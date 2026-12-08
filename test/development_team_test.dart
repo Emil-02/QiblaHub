@@ -20,26 +20,17 @@ Widget _testApp(Widget child, {ThemeMode themeMode = ThemeMode.light}) {
 }
 
 void main() {
-  test('team data contains the lecturer and six unique students', () {
+  test('team data contains the lecturer and six students', () {
     expect(TeamData.lecturer, 'Dr. ALAMSYAH, S.Pd. I., M.H');
     expect(TeamData.members, hasLength(6));
-    expect(
-      TeamData.members.map((member) => member.studentId).toSet(),
-      hasLength(6),
-    );
-    expect(
-      TeamData.members
-          .map((member) => '${member.name}|${member.studentId}')
-          .toList(),
-      [
-        'Dwi Azzahra Sasqila Fitri|105841118724',
-        'Wuri Satya Natama|105841118824',
-        'Emil Rahmat|105841119124',
-        'Tyara Ayuliansyah|105841119524',
-        'Gefira Nur Fatima|105841120124',
-        'Muh Rafly Aprial Ridho|105841120324',
-      ],
-    );
+    expect(TeamData.members.map((member) => member.name).toList(), [
+      'Dwi Azzahra Sasqila Fitri',
+      'Wuri Satya Natama',
+      'Emil Rahmat',
+      'Tyara Ayuliansyah',
+      'Gefira Nur Fatima',
+      'Muh Rafly Aprial Ridho',
+    ]);
   });
 
   testWidgets('development team card is responsive and tappable', (
