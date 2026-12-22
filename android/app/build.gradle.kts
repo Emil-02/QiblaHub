@@ -17,7 +17,8 @@ val keystoreProperties = Properties().apply {
 
 android {
     namespace = "com.qiblahub.qiblahub"
-    compileSdk = flutter.compileSdkVersion
+    // flutter_local_notifications 23 dan androidx.core 1.19 butuh compileSdk minimal 37.
+    compileSdk = maxOf(flutter.compileSdkVersion, 37)
     ndkVersion = flutter.ndkVersion
 
     compileOptions {
